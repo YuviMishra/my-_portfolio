@@ -28,7 +28,9 @@ const resumeData = {
     certifications: [
         "Generative AI Certification — Microsoft",
         "Azure Fundamentals — Microsoft",
-        "AWS Certified Cloud Practitioner — AWS"
+        "AWS Certified Cloud Practitioner — AWS",
+        "Create Copilot Agents (Copilot Studio) — Microsoft",
+        "Learning Copilot — LinkedIn Learning"
     ],
     awards: [
         "Spot Award from Bristlecone (Jul 2025) — Appreciated for leading smart AI initiatives at Mahindra, like building chatbots, automating OCR processes, and exploring Generative AI use cases.",
